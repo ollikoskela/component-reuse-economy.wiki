@@ -37,21 +37,17 @@ The model uses a **normal distribution** for many parameters, with a global stan
 # Parameter Descriptions (with Math)
 
 - **sourceSpawnRateLower**  
-  $
+  $$
   \text{Rate} \sim \text{Uniform}(a, b)
-  $  
+  $$ 
   Lower bound for rate at which material sources appear.
 
 - **materialAvailableMean**  
-  $
-  M \sim \mathcal{N}(\mu = \text{materialAvailableMean}, \sigma = \text{global\_sigma})
-  $  
+  $ M \sim \mathcal{N}(\mu = \text{materialAvailableMean}, \sigma = \text{global\_sigma}) $  
   Defines average materials from disassembly.
 
 - **availableInMean**  
-  \[
-  T_{available} \sim \mathcal{N}(\mu = \text{availableInMean}, \sigma = \text{global\_sigma})
-  \]
+  \[ T_{available} \sim \mathcal{N}(\mu = \text{availableInMean}, \sigma = \text{global\_sigma}) \]
 
 - **userSpawnIntervalMean**  
   \[
