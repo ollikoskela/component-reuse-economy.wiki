@@ -48,7 +48,7 @@ The model uses a **normal distribution** for many parameters, with a global stan
   $$T_{available} \sim \mathcal{N}(\mu = \text{availableInMean}, \sigma = \text{global\_sigma})$$
 
 - **userSpawnIntervalMean**  
-  $$T_{user\_spawn} \sim \mathcal{N}(\mu = \text{userSpawnIntervalMean}, \sigma = \text{global\_sigma})$$
+  $$T_{\text{user_spawn}} \sim \mathcal{N}(\mu = \text{userSpawnIntervalMean}, \sigma = \text{global\_sigma})$$
 
 - **materialRequiredMean**  
   \[
