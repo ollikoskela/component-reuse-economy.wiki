@@ -45,7 +45,7 @@ The model uses a **normal distribution** for many parameters, with a global stan
   Defines the **available?** materials from disassembly, where $\mu$ is mean of material available at each location (parameter `materialAvailableMean`) and $\sigma$ is set global variance for material distribution (`global_sigma`).
 
 - **availableInMean**  
-  \[T_{available} \sim \mathcal{N}(\mu = \text{availableInMean}, \sigma = \text{global\_sigma})\]
+  $$T_{available} \sim \mathcal{N}(\mu = \text{availableInMean}, \sigma = \text{global\_sigma})$$
 
 - **userSpawnIntervalMean**  
   \[
