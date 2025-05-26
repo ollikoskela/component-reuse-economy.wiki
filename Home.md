@@ -36,9 +36,10 @@ The model uses a **normal distribution** for many parameters, with a global stan
 
 # Parameter Descriptions (with Math)
 
-- **sourceSpawnRateLower**  
-  $$\text{Rate} \sim \text{Uniform}(a, b)$$   
-  Lower bound for rate at which material sources appear.
+- **sourceSpawnIntervalMean**  
+  $$T_{SourceSpawn} \sim \mathcal{N}(\mu = \text{userSpawnIntervalMean}, \sigma = \text{globalSigma})$$ 
+  Defines the average interval at which source sites appear in the simulation.
+  
 
 - **materialAvailableMean**  
   $$M \sim \mathcal{N}(\mu, \sigma)$$   
