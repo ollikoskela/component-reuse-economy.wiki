@@ -30,7 +30,7 @@ By adjusting parameters like material availability, transport delays, and pricin
 ### Controls
 (Screenshots pending.)
 
-The model uses a **normal distribution** for many parameters, with a global standard deviation value `global_sigma`.
+The model uses a **normal distribution** for many parameters, with a global standard deviation value `globalSigma`.
 
 ---
 
@@ -48,7 +48,7 @@ The model uses a **normal distribution** for many parameters, with a global stan
   $$T_{available} \sim \mathcal{N}(\mu = \text{availableInMean}, \sigma = \text{globalSigma})$$
 
 - **userSpawnIntervalMean**  
-  $$T_{user\_spawn} \sim \mathcal{N}(\mu = \text{userSpawnIntervalMean}, \sigma = \text{global\_sigma})$$
+  $$T_{user\_spawn} \sim \mathcal{N}(\mu = \text{userSpawnIntervalMean}, \sigma = \text{globalSigma})$$
 
 - **materialRequiredMean**  
   \[
